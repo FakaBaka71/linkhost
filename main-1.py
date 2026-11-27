@@ -15,22 +15,24 @@ from telebot import types
 from werkzeug.utils import secure_filename
 
 # =========================================================
-# CONFIGURATION - Set these in Render > Environment
+# CONFIGURATION - DIRECT SETUP
 # =========================================================
-TOKEN = os.getenv("BOT_TOKEN", "9060874988:AAGjea25zE9O3bXVFbGss7AIXJ7WH_9E9jk").strip()
-API_KEY = os.getenv("HOSTING_API_KEY", "").strip()
 
-OWNER_ID = int(os.getenv("OWNER_ID", "8614383351"))
-OWNER_USERNAME = os.getenv("OWNER_USERNAME", "@Bangladeshi")
+# Telegram Bot Token
+TOKEN = "9060874988:AAGjea25zE9O3bXVFbGss7AIXJ7WH_9E9jk"
 
-# Render automatically provides RENDER_EXTERNAL_URL for Web Services.
-PUBLIC_BASE_URL = (
-    os.getenv("PUBLIC_BASE_URL")
-    or os.getenv("RENDER_EXTERNAL_URL")
-    or ""
-).strip().rstrip("/")
+# Hosting API Secret Key (নিজের Secret Key তৈরি করো)
+API_KEY = "DARK_LEO_HOSTING_2026_SECRET_8392"
 
-PORT = int(os.getenv("PORT", "10000"))
+# Owner Settings
+OWNER_ID = 8614383351
+OWNER_USERNAME = "@Bangladeshi"
+
+# Public Hosting URL
+PUBLIC_BASE_URL = "https://linkhost.onrender.com"
+
+# Server Port
+PORT = 10000
 
 COIN_SYSTEM = True
 DEFAULT_FREE_COINS = 2
