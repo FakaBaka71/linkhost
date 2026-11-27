@@ -17,7 +17,7 @@ from werkzeug.utils import secure_filename
 # =========================================================
 # CONFIGURATION - Set these in Render > Environment
 # =========================================================
-TOKEN = os.getenv("BOT_TOKEN", "").strip()
+TOKEN = os.getenv("BOT_TOKEN", "9060874988:AAGjea25zE9O3bXVFbGss7AIXJ7WH_9E9jk").strip()
 API_KEY = os.getenv("HOSTING_API_KEY", "").strip()
 
 OWNER_ID = int(os.getenv("OWNER_ID", "8614383351"))
