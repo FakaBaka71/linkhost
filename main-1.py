@@ -524,7 +524,7 @@ def send_welcome(message):
     safe_send(
         message.chat.id,
         "==============================\n"
-        "     🚀 VIP HTML HOSTING BOT 🚀    \n"
+        "     🚀 BHHF HTML HOSTING BOT 🚀    \n"
         "==============================\n\n"
         "🌟 Welcome To Our Html Hosting Bot 🌟\n\n"
         "💎 Features Included:\n"
