@@ -26,7 +26,7 @@ API_KEY = "DARK_LEO_HOSTING_2026_SECRET_8392"
 
 # Owner Settings
 OWNER_ID = 8614383351
-OWNER_USERNAME = "@Bangladeshi"
+OWNER_USERNAME = "@BangIadeshi"
 
 # Public Hosting URL
 PUBLIC_BASE_URL = "https://linkhost.onrender.com"
