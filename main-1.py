@@ -22,7 +22,7 @@ from werkzeug.utils import secure_filename
 TOKEN = "9060874988:AAGjea25zE9O3bXVFbGss7AIXJ7WH_9E9jk"
 
 # Hosting API Secret Key (নিজের Secret Key তৈরি করো)
-API_KEY = "DARK_LEO_HOSTING_2026_SECRET_8392"
+API_KEY = "TFXANvkxbMmgKPoS4nmpFyYNblDZDUD-MDNRq-avLBprnP7tzRHGZgjWW_87grtd"
 
 # Owner Settings
 OWNER_ID = 8614383351
