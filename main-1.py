@@ -62,11 +62,11 @@ if not PUBLIC_BASE_URL.startswith("https://"):
 
 
 # =========================================================
-# PERSISTENT STORAGE
+# =========================================================
+# STORAGE - RENDER FREE HOSTING
 # =========================================================
 
-# Render Persistent Disk mount path: /var/data
-DATA_DIR = os.getenv("DATA_DIR", "/var/data")
+DATA_DIR = os.path.join(os.getcwd(), "data")
 
 os.makedirs(DATA_DIR, exist_ok=True)
 
@@ -80,7 +80,6 @@ HOSTED_FILES = []
 USER_STATES = {}
 
 DATA_LOCK = threading.RLock()
-
 
 # =========================================================
 # JSON DATABASE SAVE
